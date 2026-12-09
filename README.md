@@ -4,4 +4,4 @@ This is a simple Streamlit application for extracting text from uploaded images 
 
 ![Main](/main.png)
 
-![Extarct](/extract.png)
+![Extract](/extract.png)
